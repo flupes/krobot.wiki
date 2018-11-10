@@ -55,9 +55,28 @@ At this point, the board is functional and working with the eMMC.
 sudo apt-get update
 sudo apt-get upgrade
 ```
+* Set timezone with ` sudo armbian-config`
 * Setup a fixed IP using `nmcli`
 * Setup wireless with `nmtui-connect` (and also configure a fixed IP)
 * Check wireless, configure your ssh keys, remove ethernet cable, reboot
+
+### Format SC-card for extra disk space
+
+* Insert the SD-card
+* Identify the right block device with `lsblk`
+* Create one single partition on the SD card
+  * use parted: `sudo parted /dev/mmcblk0` (make sure that you are not formatting the wrong disk!)
+  * create partition table: `mklabel msdos`
+  * create a single big partition: `mkpart primary ext4 1MiB 100%`
+* Format the partition: `sudo mkfs.ext4 -L data /dev/mmcblk0p`
+* Mount the sdcard
+  * Create mount point: `sudo mkdir /sdcard`
+  * Edit `/etc/fstab` (as root) and add the line:
+```
+LABEL=data /sdcard ext4 defaults 1 2
+```
+  * Mount the SD-card: `sudo mount -av`
+  * Correct the permissions: `sudo chown -R krobot:krobot /sdcard/.`
 
 ## Advantages compared to Pi-3
 
