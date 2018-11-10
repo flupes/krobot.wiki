@@ -78,6 +78,12 @@ LABEL=data /sdcard ext4 defaults 1 2
   * Mount the SD-card: `sudo mount -av`
   * Correct the permissions: `sudo chown -R krobot:krobot /sdcard/.`
 
+### Install extra packages
+
+```
+sudo apt install tmux byobu
+```
+
 ## Advantages compared to Pi-3
 
 * Onboard 16GB eMMC
