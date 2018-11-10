@@ -48,6 +48,17 @@ So we follow the instruction using the [UMS mode](https://tinkerboarding.co.uk/w
 
 At this point, the board is functional and working with the eMMC.
 
+### Initial configuration
+
+* Update the system
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+* Setup a fixed IP using `nmcli`
+* Setup wireless with `nmtui-connect` (and also configure a fixed IP)
+* Check wireless, configure your ssh keys, remove ethernet cable, reboot
+
 ## Advantages compared to Pi-3
 
 * Onboard 16GB eMMC
