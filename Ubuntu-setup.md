@@ -28,3 +28,14 @@ sudo apt-get install adapta-gtk-theme adapta-backgrounds
 sudo apt-get install gnome-tweak-tool
 gnome-tweaks
 ```
+## ROS
+
+Follow [ROS Melodic Installation on Ubuntu](http://wiki.ros.org/melodic/Installation/Ubuntu)
+
+## Utilities
+```
+sudo apt install git htop
+sudo apt install emacs-nox elpa-zenburn-theme
+# Add to .emacs
+(load-theme 'zenburn t)
+```
