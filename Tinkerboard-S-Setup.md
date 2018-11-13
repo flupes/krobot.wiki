@@ -87,6 +87,21 @@ LABEL=data /sdcard ext4 defaults 1 2
 sudo apt install tmux byobu
 ```
 
+## Scripts
+
+### Print CPU/GPU temperatures
+
+```
+#!/bin/bash                                                                                                             
+zones=("zone0" "zone1")
+
+for z in ${zones[@]}; do                                                                                                    
+  mcelcius=`cat /sys/class/thermal/thermal_${z}/temp`                                                                     
+  printf "temp_${z}=%.1f\n" $(echo "scale=3;${mcelcius}/1000" | bc)
+done
+printf "\n"
+```
+
 ## Advantages compared to Pi-3
 
 * Onboard 16GB eMMC
