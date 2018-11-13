@@ -5,6 +5,9 @@
 
 [Tinker Board S User Manual](https://dlcdnets.asus.com/pub/ASUS/mb/Embedded_IPC/TinkerBoard_S/E13446_Tinker_Board_S_UM_WEB.pdf)
 
+## Other source of information
+[UK **tinker**board wiki ](https://tinkerboarding.co.uk/wiki/index.php/Main_Page)
+
 ## Images
 
 [UK wiki with links to TinkerOS Debian downloads](https://tinkerboarding.co.uk/wiki/index.php/TinkerOS)
