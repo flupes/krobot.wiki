@@ -6,7 +6,7 @@
 * *Need to enable Intel-VT in the BIOS to allow 64 guest install*
 * Choose "manual" mode rather than guided
 * Create a new disk with 64GB of space (no pre-allocation necessary)
-* Use Ubuntu image `[ubuntu-18.04.1-desktop-amd64](http://releases.ubuntu.com/18.04/)`
+* Use Ubuntu image [ubuntu-18.04.1-desktop-amd64](http://releases.ubuntu.com/18.04/) (verify the shasums)
 * Select "minimal install" rather than the full desktop
 * upgrade to latest (`apt update + upgrade`)
 
