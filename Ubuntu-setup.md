@@ -22,10 +22,10 @@
 ## Add a less aggressive theme (for the eyes)
 
 ```
-sudo apt-add-repository ppa:tista/apdata
+sudo apt-add-repository ppa:tista/adapta
 sudo apt-get update
-sudo apt-get install adapta-gtk-theme adapta-backgrounds
-sudo apt-get install gnome-tweak-tool
+sudo apt-get install -y adapta-gtk-theme adapta-backgrounds
+sudo apt-get install -y gnome-tweak-tool
 gnome-tweaks
 ```
 ## ROS
